@@ -1,2 +1,2 @@
 # CPH2381-DiamondKernel
-Creds: @DiamonDIVANO
+Creds: @diathequeen
